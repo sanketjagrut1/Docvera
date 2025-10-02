@@ -1,0 +1,2401 @@
+symptom_text,disease,doctor_type,urgency
+"I have fatigue, chills.",Flu,General Physician,Medium
+"I have fever, mild headache, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have fever, chest pain, shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have blisters, dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have vomiting, stomach pain, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have lethargy, high fever, cough.",Child Fever,Pediatrician,Medium
+"I have blisters, dry skin.",Eczema,Dermatologist,Low
+"I have shortness of breath, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have mild abdominal pain, nausea, morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have dizziness, sweating, chest pain, shortness of breath.",Heart Attack,Cardiologist,High
+"I have morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have chills, cough.",Flu,General Physician,Medium
+"I have cough with phlegm, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have skin inflammation, blisters, dry skin.",Eczema,Dermatologist,Low
+"I have chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have blurred vision, headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have throbbing headache, sensitivity to light, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have blurred vision, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have fever, sore throat, cough, mild headache, runny nose.",Common Cold,General Physician,Low
+"I have red itchy rash, dry skin, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have sensitivity to light, throbbing headache, blurred vision, nausea.",Migraine,Neurologist,Low
+"I have dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have runny nose, cough, mild headache, sore throat, fever.",Common Cold,General Physician,Low
+"I have shortness of breath, persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have excessive thirst, fatigue, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have headache, dizziness, blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have headache, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have blisters, skin inflammation, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have dizziness, chest pain, sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have blisters, dry skin, skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have high fever, lethargy, cough, diarrhea.",Child Fever,Pediatrician,Medium
+"I have wheezing, shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have blurred vision, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have cough, high fever.",Flu,General Physician,Medium
+"I have chills, high fever, cough, body ache, fatigue.",Flu,General Physician,Medium
+"I have missed period, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have vomiting, lethargy, diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have high fever, vomiting, lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have fatigue, high fever, chills, body ache, cough.",Flu,General Physician,Medium
+"I have high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have nausea, dizziness, chest pain, sweating.",Heart Attack,Cardiologist,High
+"I have persistent cough, chest tightness, shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have nausea, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have shortness of breath, persistent cough, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have nausea, stomach pain, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, fatigue, chills.",Flu,General Physician,Medium
+"I have dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have sensitivity to light, nausea.",Migraine,Neurologist,Low
+"I have excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have mild abdominal pain, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have high fever, diarrhea, vomiting.",Child Fever,Pediatrician,Medium
+"I have fever, sore throat, cough, mild headache, runny nose.",Common Cold,General Physician,Low
+"I have shortness of breath, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have cough with phlegm, fever, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have nausea, dizziness, sweating, chest pain, shortness of breath.",Heart Attack,Cardiologist,High
+"I have vomiting, nausea, stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have chills, high fever, fatigue, body ache.",Flu,General Physician,Medium
+"I have blisters, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have diarrhea, lethargy.",Child Fever,Pediatrician,Medium
+"I have sensitivity to light, nausea.",Migraine,Neurologist,Low
+"I have sensitivity to light, nausea.",Migraine,Neurologist,Low
+"I have cough, mild headache.",Common Cold,General Physician,Low
+"I have shortness of breath, cough with phlegm, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have morning sickness, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, sensitivity to light, throbbing headache, blurred vision.",Migraine,Neurologist,Low
+"I have chest discomfort, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have lethargy, diarrhea, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have headache, blurred vision, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have throbbing headache, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have throbbing headache, sensitivity to light, blurred vision, nausea.",Migraine,Neurologist,Low
+"I have excessive thirst, frequent urination, fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have cough with phlegm, shortness of breath, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have diarrhea, high fever, cough, vomiting.",Child Fever,Pediatrician,Medium
+"I have mild abdominal pain, nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have headache, blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have cough, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have persistent cough, shortness of breath, chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have mild abdominal pain, missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have shortness of breath, dizziness, chest pain, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have chest pain, fever, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have chills, high fever.",Flu,General Physician,Medium
+"I have chills, fatigue.",Flu,General Physician,Medium
+"I have lethargy, diarrhea, vomiting, high fever.",Child Fever,Pediatrician,Medium
+"I have fatigue, weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have stomach pain, bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have fatigue, body ache, high fever.",Flu,General Physician,Medium
+"I have dizziness, chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have high fever, diarrhea.",Child Fever,Pediatrician,Medium
+"I have weight loss, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have cough, fever, sore throat, runny nose.",Common Cold,General Physician,Low
+"I have chest pain, cough with phlegm, fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have chest tightness, wheezing, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have high fever, lethargy, diarrhea, vomiting.",Child Fever,Pediatrician,Medium
+"I have blurred vision, dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have vomiting, nausea, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have chills, high fever.",Flu,General Physician,Medium
+"I have shortness of breath, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have chest pain, shortness of breath, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have chest pain, nausea, dizziness, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have cough, vomiting.",Child Fever,Pediatrician,Medium
+"I have fatigue, high fever, body ache.",Flu,General Physician,Medium
+"I have bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have bloating, vomiting, nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have red itchy rash, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have diarrhea, cough, lethargy.",Child Fever,Pediatrician,Medium
+"I have fever, sore throat, mild headache, cough.",Common Cold,General Physician,Low
+"I have weight loss, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have fatigue, body ache.",Flu,General Physician,Medium
+"I have bloating, nausea, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have blisters, red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have morning sickness, nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have high fever, cough, body ache, fatigue.",Flu,General Physician,Medium
+"I have excessive thirst, fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have sore throat, cough, mild headache, runny nose.",Common Cold,General Physician,Low
+"I have lethargy, diarrhea, cough, high fever.",Child Fever,Pediatrician,Medium
+"I have excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have vomiting, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have stomach pain, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have dizziness, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have blurred vision, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have blurred vision, throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have stomach pain, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have sore throat, mild headache, runny nose.",Common Cold,General Physician,Low
+"I have sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have throbbing headache, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have dizziness, chest pain, shortness of breath, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have bloating, nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have blurred vision, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have sore throat, cough, runny nose.",Common Cold,General Physician,Low
+"I have shortness of breath, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have dizziness, chest pain, nausea, sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have fever, cough with phlegm, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have stomach pain, nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have chest pain, fever, shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have frequent urination, fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have vomiting, nausea, stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have dizziness, blurred vision, headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, runny nose.",Common Cold,General Physician,Low
+"I have nausea, sweating, shortness of breath, chest pain.",Heart Attack,Cardiologist,High
+"I have nausea, bloating, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have weight loss, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have dizziness, headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have sweating, nausea.",Heart Attack,Cardiologist,High
+"I have shortness of breath, dizziness, nausea, sweating, chest pain.",Heart Attack,Cardiologist,High
+"I have nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have nausea, missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have mild headache, runny nose, sore throat, cough, fever.",Common Cold,General Physician,Low
+"I have chills, cough, body ache, high fever, fatigue.",Flu,General Physician,Medium
+"I have bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have body ache, cough, high fever, chills, fatigue.",Flu,General Physician,Medium
+"I have sensitivity to light, blurred vision, nausea.",Migraine,Neurologist,Low
+"I have bloating, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have weight loss, excessive thirst, fatigue, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have dizziness, nausea, chest pain.",Heart Attack,Cardiologist,High
+"I have chest pain, cough with phlegm, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have cough, chills, high fever.",Flu,General Physician,Medium
+"I have dizziness, headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have blisters, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have stomach pain, bloating, nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have persistent cough, shortness of breath, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have chest discomfort, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have chills, fatigue, cough, body ache.",Flu,General Physician,Medium
+"I have sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have vomiting, lethargy, diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have chills, fatigue, cough, body ache.",Flu,General Physician,Medium
+"I have blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have fatigue, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have wheezing, persistent cough, shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have stomach pain, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have mild headache, sore throat, cough, fever, runny nose.",Common Cold,General Physician,Low
+"I have cough, fever, mild headache, sore throat, runny nose.",Common Cold,General Physician,Low
+"I have chest tightness, shortness of breath, persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have weight loss, frequent urination, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have high fever, vomiting, cough, diarrhea.",Child Fever,Pediatrician,Medium
+"I have nausea, missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have excessive thirst, frequent urination, fatigue.",Diabetes,Endocrinologist,Medium
+"I have chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have nausea, sweating, dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have lethargy, vomiting.",Child Fever,Pediatrician,Medium
+"I have diarrhea, cough, lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have chills, body ache.",Flu,General Physician,Medium
+"I have frequent urination, weight loss, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have dizziness, sweating.",Heart Attack,Cardiologist,High
+"I have cough, fatigue, high fever, chills, body ache.",Flu,General Physician,Medium
+"I have dry skin, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have excessive thirst, fatigue, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have weight loss, excessive thirst, fatigue, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have dry skin, blisters.",Eczema,Dermatologist,Low
+"I have wheezing, shortness of breath, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have blisters, skin inflammation, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have shortness of breath, chest pain.",Heart Attack,Cardiologist,High
+"I have lethargy, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have stomach pain, bloating, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have cough, lethargy, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have fever, chest pain, shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have bloating, nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have red itchy rash, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have chest tightness, persistent cough, shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have vomiting, diarrhea.",Child Fever,Pediatrician,Medium
+"I have cough, diarrhea.",Child Fever,Pediatrician,Medium
+"I have nausea, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have stomach pain, bloating, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have lethargy, vomiting, diarrhea, cough.",Child Fever,Pediatrician,Medium
+"I have nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have blisters, dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have skin inflammation, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have nausea, missed period, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, vomiting, high fever.",Child Fever,Pediatrician,Medium
+"I have nausea, bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have fever, mild headache, cough, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have nausea, mild abdominal pain, morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have bloating, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have body ache, chills, cough.",Flu,General Physician,Medium
+"I have cough, runny nose.",Common Cold,General Physician,Low
+"I have skin inflammation, dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have throbbing headache, sensitivity to light, blurred vision, nausea.",Migraine,Neurologist,Low
+"I have blurred vision, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have red itchy rash, dry skin, skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have mild headache, runny nose, fever, cough, sore throat.",Common Cold,General Physician,Low
+"I have runny nose, cough, sore throat, fever, mild headache.",Common Cold,General Physician,Low
+"I have cough with phlegm, shortness of breath, chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have skin inflammation, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have body ache, high fever, chills, cough.",Flu,General Physician,Medium
+"I have dry skin, blisters, skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have mild headache, fever, runny nose.",Common Cold,General Physician,Low
+"I have blurred vision, headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have wheezing, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have chest discomfort, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have chest pain, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have chest pain, dizziness, nausea, sweating.",Heart Attack,Cardiologist,High
+"I have fatigue, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have chest pain, sweating.",Heart Attack,Cardiologist,High
+"I have fatigue, body ache, cough, chills, high fever.",Flu,General Physician,Medium
+"I have chest discomfort, headache, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have high fever, lethargy, diarrhea, cough.",Child Fever,Pediatrician,Medium
+"I have nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have dry skin, blisters.",Eczema,Dermatologist,Low
+"I have vomiting, lethargy, diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have cough with phlegm, chest pain, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have nausea, sweating, chest pain.",Heart Attack,Cardiologist,High
+"I have weight loss, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have stomach pain, nausea, bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have chest discomfort, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have cough with phlegm, chest pain.",Pneumonia,Pulmonologist,High
+"I have cough, fever.",Common Cold,General Physician,Low
+"I have vomiting, nausea, stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have headache, dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have sensitivity to light, throbbing headache, blurred vision, nausea.",Migraine,Neurologist,Low
+"I have morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have skin inflammation, dry skin, blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have chest discomfort, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have sore throat, fever, cough, runny nose.",Common Cold,General Physician,Low
+"I have body ache, cough, chills, high fever.",Flu,General Physician,Medium
+"I have nausea, bloating, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have bloating, stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have red itchy rash, dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have chest tightness, shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have chest discomfort, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, wheezing, persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have missed period, mild abdominal pain, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have fatigue, chills.",Flu,General Physician,Medium
+"I have weight loss, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have chills, cough, body ache, high fever.",Flu,General Physician,Medium
+"I have sore throat, mild headache, fever.",Common Cold,General Physician,Low
+"I have fatigue, frequent urination, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have cough, vomiting, lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have body ache, fatigue.",Flu,General Physician,Medium
+"I have frequent urination, fatigue, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have dizziness, blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have stomach pain, bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have missed period, morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have excessive thirst, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have cough with phlegm, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, nausea.",Heart Attack,Cardiologist,High
+"I have blurred vision, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have sore throat, mild headache, cough, runny nose, fever.",Common Cold,General Physician,Low
+"I have sore throat, cough, runny nose, mild headache, fever.",Common Cold,General Physician,Low
+"I have cough with phlegm, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have blurred vision, chest discomfort, headache, dizziness.",Hypertension,Cardiologist,Medium
+"I have lethargy, diarrhea.",Child Fever,Pediatrician,Medium
+"I have nausea, sensitivity to light, throbbing headache, blurred vision.",Migraine,Neurologist,Low
+"I have dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have cough with phlegm, chest pain, fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have excessive thirst, frequent urination, weight loss, fatigue.",Diabetes,Endocrinologist,Medium
+"I have persistent cough, chest tightness, wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have fever, shortness of breath, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have sore throat, runny nose, fever.",Common Cold,General Physician,Low
+"I have nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have chest pain, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have chest discomfort, headache, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have frequent urination, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have morning sickness, missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have cough with phlegm, fever, shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have morning sickness, missed period, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have body ache, cough, fatigue, chills, high fever.",Flu,General Physician,Medium
+"I have headache, chest discomfort, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have mild abdominal pain, morning sickness, missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have frequent urination, weight loss, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have red itchy rash, skin inflammation, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have blisters, dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have blurred vision, headache, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have nausea, dizziness, sweating, shortness of breath, chest pain.",Heart Attack,Cardiologist,High
+"I have runny nose, sore throat, fever.",Common Cold,General Physician,Low
+"I have diarrhea, high fever, lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have missed period, morning sickness, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have chest tightness, persistent cough, shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have high fever, diarrhea.",Child Fever,Pediatrician,Medium
+"I have wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have vomiting, nausea, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have dry skin, blisters, skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have blurred vision, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have lethargy, vomiting, cough.",Child Fever,Pediatrician,Medium
+"I have blurred vision, dizziness, chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have vomiting, cough, diarrhea, lethargy.",Child Fever,Pediatrician,Medium
+"I have chest pain, shortness of breath, sweating, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have nausea, throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have red itchy rash, dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have cough with phlegm, fever, shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have sore throat, mild headache, runny nose, cough.",Common Cold,General Physician,Low
+"I have skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have cough, body ache.",Flu,General Physician,Medium
+"I have weight loss, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have dry skin, blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have sweating, nausea, chest pain, shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have mild abdominal pain, morning sickness, nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have chest tightness, wheezing, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have headache, chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have cough, mild headache.",Common Cold,General Physician,Low
+"I have vomiting, bloating, nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have fever, chest pain, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have throbbing headache, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have cough with phlegm, shortness of breath, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have vomiting, lethargy.",Child Fever,Pediatrician,Medium
+"I have mild abdominal pain, missed period, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have sensitivity to light, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have excessive thirst, weight loss, fatigue.",Diabetes,Endocrinologist,Medium
+"I have throbbing headache, blurred vision, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have chest discomfort, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have dizziness, chest discomfort, blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have skin inflammation, dry skin, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have persistent cough, shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have high fever, cough, body ache, chills, fatigue.",Flu,General Physician,Medium
+"I have missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have diarrhea, vomiting, lethargy.",Child Fever,Pediatrician,Medium
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have fever, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have sweating, chest pain, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have cough, high fever, fatigue.",Flu,General Physician,Medium
+"I have blurred vision, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have high fever, body ache, chills, cough, fatigue.",Flu,General Physician,Medium
+"I have headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, dizziness, chest pain, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have cough, mild headache, fever, runny nose.",Common Cold,General Physician,Low
+"I have shortness of breath, persistent cough, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, dizziness, nausea, sweating.",Heart Attack,Cardiologist,High
+"I have cough, high fever, body ache, fatigue.",Flu,General Physician,Medium
+"I have cough, lethargy.",Child Fever,Pediatrician,Medium
+"I have diarrhea, lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have cough, chills, high fever, body ache.",Flu,General Physician,Medium
+"I have mild headache, sore throat, runny nose, fever.",Common Cold,General Physician,Low
+"I have mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have fever, mild headache, sore throat, cough.",Common Cold,General Physician,Low
+"I have chest pain, sweating, shortness of breath, nausea.",Heart Attack,Cardiologist,High
+"I have diarrhea, vomiting.",Child Fever,Pediatrician,Medium
+"I have chest pain, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have bloating, vomiting, nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have fatigue, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have cough, fever, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have mild headache, sore throat.",Common Cold,General Physician,Low
+"I have nausea, sensitivity to light, blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have high fever, chills, fatigue, cough, body ache.",Flu,General Physician,Medium
+"I have fever, cough with phlegm, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have persistent cough, chest tightness, shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have diarrhea, cough, lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have headache, blurred vision, dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have fever, sore throat, runny nose, cough, mild headache.",Common Cold,General Physician,Low
+"I have bloating, vomiting, stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have mild headache, runny nose, cough, fever, sore throat.",Common Cold,General Physician,Low
+"I have morning sickness, missed period, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have weight loss, fatigue.",Diabetes,Endocrinologist,Medium
+"I have chills, cough, fatigue, high fever, body ache.",Flu,General Physician,Medium
+"I have weight loss, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have headache, dizziness, chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have sweating, nausea, shortness of breath, dizziness, chest pain.",Heart Attack,Cardiologist,High
+"I have chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have shortness of breath, cough with phlegm, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have dizziness, sweating, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have stomach pain, bloating, nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have mild headache, cough.",Common Cold,General Physician,Low
+"I have cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have shortness of breath, sweating, nausea, chest pain.",Heart Attack,Cardiologist,High
+"I have high fever, chills, cough.",Flu,General Physician,Medium
+"I have wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have runny nose, mild headache.",Common Cold,General Physician,Low
+"I have body ache, fatigue, high fever, cough.",Flu,General Physician,Medium
+"I have sweating, dizziness, shortness of breath, chest pain.",Heart Attack,Cardiologist,High
+"I have fatigue, high fever, cough, chills.",Flu,General Physician,Medium
+"I have nausea, morning sickness, mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have missed period, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have vomiting, cough, high fever.",Child Fever,Pediatrician,Medium
+"I have nausea, blurred vision.",Migraine,Neurologist,Low
+"I have blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have blurred vision, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have sore throat, mild headache.",Common Cold,General Physician,Low
+"I have red itchy rash, skin inflammation, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have blisters, dry skin, red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have fever, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have vomiting, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have nausea, bloating, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have chest pain, dizziness.",Heart Attack,Cardiologist,High
+"I have runny nose, fever, cough, sore throat, mild headache.",Common Cold,General Physician,Low
+"I have cough with phlegm, chest pain.",Pneumonia,Pulmonologist,High
+"I have stomach pain, bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have wheezing, chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have fatigue, cough, chills, high fever, body ache.",Flu,General Physician,Medium
+"I have persistent cough, chest tightness, shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have dizziness, sweating.",Heart Attack,Cardiologist,High
+"I have nausea, dizziness, sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have high fever, cough, body ache, chills, fatigue.",Flu,General Physician,Medium
+"I have mild headache, sore throat, runny nose, cough, fever.",Common Cold,General Physician,Low
+"I have chest tightness, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have body ache, cough, high fever.",Flu,General Physician,Medium
+"I have sore throat, cough, fever, mild headache, runny nose.",Common Cold,General Physician,Low
+"I have nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have morning sickness, nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have runny nose, cough, mild headache.",Common Cold,General Physician,Low
+"I have red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have chest discomfort, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have fever, cough with phlegm, chest pain.",Pneumonia,Pulmonologist,High
+"I have red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have cough, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, cough with phlegm, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have sore throat, runny nose, fever, cough.",Common Cold,General Physician,Low
+"I have throbbing headache, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have missed period, nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have chest tightness, shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have cough, body ache, high fever.",Flu,General Physician,Medium
+"I have fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have high fever, vomiting, lethargy.",Child Fever,Pediatrician,Medium
+"I have excessive thirst, weight loss, frequent urination, fatigue.",Diabetes,Endocrinologist,Medium
+"I have morning sickness, nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have frequent urination, fatigue, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have bloating, nausea, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have high fever, diarrhea, vomiting, cough.",Child Fever,Pediatrician,Medium
+"I have vomiting, nausea, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have bloating, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, nausea, sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have vomiting, lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have fatigue, high fever.",Flu,General Physician,Medium
+"I have nausea, chest pain, shortness of breath, sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have cough, high fever, lethargy, diarrhea.",Child Fever,Pediatrician,Medium
+"I have runny nose, cough, fever.",Common Cold,General Physician,Low
+"I have excessive thirst, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have headache, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have high fever, body ache.",Flu,General Physician,Medium
+"I have sore throat, cough, fever, runny nose, mild headache.",Common Cold,General Physician,Low
+"I have sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have high fever, diarrhea, vomiting, cough.",Child Fever,Pediatrician,Medium
+"I have vomiting, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have runny nose, mild headache, fever, cough, sore throat.",Common Cold,General Physician,Low
+"I have missed period, mild abdominal pain, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have sweating, nausea.",Heart Attack,Cardiologist,High
+"I have bloating, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have fatigue, chills, cough, body ache.",Flu,General Physician,Medium
+"I have missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, persistent cough, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have nausea, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have high fever, lethargy.",Child Fever,Pediatrician,Medium
+"I have nausea, throbbing headache, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have nausea, stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have shortness of breath, dizziness, nausea, sweating.",Heart Attack,Cardiologist,High
+"I have nausea, missed period, morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have lethargy, cough, diarrhea.",Child Fever,Pediatrician,Medium
+"I have red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have cough, chills.",Flu,General Physician,Medium
+"I have shortness of breath, chest pain, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have cough with phlegm, chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have sensitivity to light, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have morning sickness, missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have dry skin, skin inflammation, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have high fever, chills, cough, body ache.",Flu,General Physician,Medium
+"I have vomiting, bloating, nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have frequent urination, weight loss, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have cough, lethargy, diarrhea, vomiting.",Child Fever,Pediatrician,Medium
+"I have chest discomfort, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have chest pain, dizziness.",Heart Attack,Cardiologist,High
+"I have dizziness, chest pain, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have high fever, body ache, fatigue, chills.",Flu,General Physician,Medium
+"I have diarrhea, cough, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have excessive thirst, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have frequent urination, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have high fever, cough.",Child Fever,Pediatrician,Medium
+"I have sensitivity to light, throbbing headache, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have frequent urination, weight loss, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have blurred vision, nausea.",Migraine,Neurologist,Low
+"I have sore throat, runny nose, mild headache, cough, fever.",Common Cold,General Physician,Low
+"I have dizziness, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have vomiting, cough, diarrhea, lethargy.",Child Fever,Pediatrician,Medium
+"I have excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have sensitivity to light, throbbing headache, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have weight loss, fatigue, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have fever, mild headache, sore throat, cough, runny nose.",Common Cold,General Physician,Low
+"I have red itchy rash, skin inflammation, blisters, dry skin.",Eczema,Dermatologist,Low
+"I have mild abdominal pain, morning sickness, missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have chills, fatigue.",Flu,General Physician,Medium
+"I have nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have dizziness, chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have headache, chest discomfort, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have blurred vision, nausea.",Migraine,Neurologist,Low
+"I have chest tightness, wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have vomiting, diarrhea, cough.",Child Fever,Pediatrician,Medium
+"I have diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have nausea, shortness of breath, chest pain.",Heart Attack,Cardiologist,High
+"I have sore throat, fever, mild headache, runny nose, cough.",Common Cold,General Physician,Low
+"I have blisters, dry skin, red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have shortness of breath, cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have cough, mild headache, sore throat.",Common Cold,General Physician,Low
+"I have morning sickness, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have fever, shortness of breath, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have persistent cough, chest tightness, shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have frequent urination, fatigue, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have sore throat, cough, runny nose, mild headache.",Common Cold,General Physician,Low
+"I have shortness of breath, persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have sore throat, mild headache, runny nose, cough, fever.",Common Cold,General Physician,Low
+"I have diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have nausea, blurred vision.",Migraine,Neurologist,Low
+"I have dry skin, skin inflammation, blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have fever, cough, sore throat.",Common Cold,General Physician,Low
+"I have dizziness, blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have bloating, nausea, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have fever, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have lethargy, cough, vomiting, high fever.",Child Fever,Pediatrician,Medium
+"I have persistent cough, shortness of breath, chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have weight loss, excessive thirst, frequent urination, fatigue.",Diabetes,Endocrinologist,Medium
+"I have high fever, fatigue, body ache, cough.",Flu,General Physician,Medium
+"I have cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have chest pain, fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have sore throat, cough.",Common Cold,General Physician,Low
+"I have mild headache, runny nose, cough, fever.",Common Cold,General Physician,Low
+"I have diarrhea, vomiting, high fever.",Child Fever,Pediatrician,Medium
+"I have cough, high fever, diarrhea, vomiting.",Child Fever,Pediatrician,Medium
+"I have stomach pain, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have fever, cough with phlegm, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have headache, dizziness, blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have frequent urination, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have fatigue, frequent urination, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have blurred vision, sensitivity to light, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have stomach pain, nausea, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have mild headache, sore throat.",Common Cold,General Physician,Low
+"I have sore throat, runny nose, mild headache, fever, cough.",Common Cold,General Physician,Low
+"I have nausea, missed period, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have dizziness, shortness of breath, nausea, chest pain, sweating.",Heart Attack,Cardiologist,High
+"I have dizziness, chest pain.",Heart Attack,Cardiologist,High
+"I have weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have red itchy rash, blisters, dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have red itchy rash, blisters, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have chest discomfort, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have blurred vision, throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have fever, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have high fever, cough, vomiting.",Child Fever,Pediatrician,Medium
+"I have stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have diarrhea, high fever, vomiting, cough.",Child Fever,Pediatrician,Medium
+"I have vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have dizziness, blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have red itchy rash, blisters, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have persistent cough, chest tightness, wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have shortness of breath, dizziness, sweating.",Heart Attack,Cardiologist,High
+"I have sweating, chest pain.",Heart Attack,Cardiologist,High
+"I have fatigue, high fever, chills, body ache.",Flu,General Physician,Medium
+"I have skin inflammation, dry skin, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have mild headache, cough.",Common Cold,General Physician,Low
+"I have excessive thirst, weight loss, fatigue.",Diabetes,Endocrinologist,Medium
+"I have cough with phlegm, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have cough with phlegm, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have sore throat, mild headache, runny nose.",Common Cold,General Physician,Low
+"I have chest tightness, shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have chest pain, fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have wheezing, persistent cough, chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have high fever, diarrhea, vomiting.",Child Fever,Pediatrician,Medium
+"I have frequent urination, weight loss, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have missed period, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, shortness of breath, dizziness, chest pain, sweating.",Heart Attack,Cardiologist,High
+"I have frequent urination, weight loss, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have nausea, dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have mild abdominal pain, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have high fever, chills, cough.",Flu,General Physician,Medium
+"I have blurred vision, nausea.",Migraine,Neurologist,Low
+"I have skin inflammation, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have diarrhea, lethargy, vomiting.",Child Fever,Pediatrician,Medium
+"I have high fever, chills, fatigue, body ache, cough.",Flu,General Physician,Medium
+"I have cough with phlegm, shortness of breath, chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have throbbing headache, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have shortness of breath, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have mild headache, fever, runny nose, cough.",Common Cold,General Physician,Low
+"I have chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have wheezing, chest tightness, shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have nausea, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have wheezing, persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have cough, fatigue, chills, body ache.",Flu,General Physician,Medium
+"I have excessive thirst, weight loss, fatigue, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have nausea, sensitivity to light, throbbing headache, blurred vision.",Migraine,Neurologist,Low
+"I have mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have chills, cough, fatigue.",Flu,General Physician,Medium
+"I have red itchy rash, skin inflammation, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have wheezing, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have vomiting, stomach pain, bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have sweating, chest pain, nausea, shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have nausea, chest pain, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have stomach pain, bloating, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have red itchy rash, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have chills, high fever.",Flu,General Physician,Medium
+"I have frequent urination, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have excessive thirst, fatigue, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have persistent cough, chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have missed period, nausea, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have throbbing headache, sensitivity to light, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, blurred vision.",Migraine,Neurologist,Low
+"I have wheezing, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have persistent cough, wheezing, shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have diarrhea, lethargy, vomiting, high fever.",Child Fever,Pediatrician,Medium
+"I have blurred vision, dizziness, headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have cough, fatigue, high fever.",Flu,General Physician,Medium
+"I have stomach pain, vomiting, bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have shortness of breath, cough with phlegm, chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have chest pain, dizziness, shortness of breath, nausea.",Heart Attack,Cardiologist,High
+"I have nausea, missed period, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, fever.",Common Cold,General Physician,Low
+"I have fever, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have blurred vision, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have shortness of breath, fever, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have missed period, nausea, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have blisters, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have skin inflammation, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have chest pain, dizziness, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have throbbing headache, blurred vision, sensitivity to light, nausea.",Migraine,Neurologist,Low
+"I have chest tightness, wheezing, shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have fatigue, cough.",Flu,General Physician,Medium
+"I have red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have high fever, body ache.",Flu,General Physician,Medium
+"I have mild headache, sore throat.",Common Cold,General Physician,Low
+"I have bloating, nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have nausea, morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have missed period, nausea, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have frequent urination, fatigue.",Diabetes,Endocrinologist,Medium
+"I have cough with phlegm, chest pain.",Pneumonia,Pulmonologist,High
+"I have nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have skin inflammation, red itchy rash, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have sensitivity to light, throbbing headache, blurred vision, nausea.",Migraine,Neurologist,Low
+"I have vomiting, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have shortness of breath, chest tightness, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have blisters, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have chest discomfort, headache, dizziness.",Hypertension,Cardiologist,Medium
+"I have vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have fever, cough with phlegm, shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have cough, mild headache, sore throat.",Common Cold,General Physician,Low
+"I have blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have fever, cough, sore throat, runny nose, mild headache.",Common Cold,General Physician,Low
+"I have stomach pain, nausea, bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have nausea, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, runny nose, fever, sore throat.",Common Cold,General Physician,Low
+"I have morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have blurred vision, nausea.",Migraine,Neurologist,Low
+"I have chills, fatigue, body ache.",Flu,General Physician,Medium
+"I have sensitivity to light, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have skin inflammation, blisters, dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have nausea, chest pain, sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have dry skin, blisters.",Eczema,Dermatologist,Low
+"I have cough, high fever, diarrhea.",Child Fever,Pediatrician,Medium
+"I have chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have vomiting, bloating, nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have sensitivity to light, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have frequent urination, weight loss, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have nausea, bloating, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have fatigue, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have mild headache, runny nose.",Common Cold,General Physician,Low
+"I have cough, diarrhea, lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have skin inflammation, blisters, dry skin.",Eczema,Dermatologist,Low
+"I have fever, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have nausea, sweating.",Heart Attack,Cardiologist,High
+"I have lethargy, diarrhea, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have chest discomfort, blurred vision, headache, dizziness.",Hypertension,Cardiologist,Medium
+"I have vomiting, cough.",Child Fever,Pediatrician,Medium
+"I have high fever, body ache, fatigue, chills, cough.",Flu,General Physician,Medium
+"I have missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have fatigue, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have vomiting, diarrhea, cough, lethargy.",Child Fever,Pediatrician,Medium
+"I have persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have red itchy rash, skin inflammation, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have skin inflammation, blisters, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have nausea, chest pain, sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have chest tightness, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have nausea, blurred vision, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have lethargy, diarrhea.",Child Fever,Pediatrician,Medium
+"I have vomiting, high fever, cough.",Child Fever,Pediatrician,Medium
+"I have chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have dizziness, chest pain, nausea, sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have body ache, cough, high fever.",Flu,General Physician,Medium
+"I have red itchy rash, dry skin, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have cough, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have skin inflammation, dry skin, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have chills, cough, fatigue, body ache, high fever.",Flu,General Physician,Medium
+"I have cough, mild headache, sore throat.",Common Cold,General Physician,Low
+"I have sore throat, mild headache.",Common Cold,General Physician,Low
+"I have chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have vomiting, lethargy, high fever, cough.",Child Fever,Pediatrician,Medium
+"I have high fever, cough, chills, body ache.",Flu,General Physician,Medium
+"I have blisters, red itchy rash, dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have mild abdominal pain, nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have morning sickness, nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have wheezing, chest tightness, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have nausea, bloating, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have fatigue, cough, body ache.",Flu,General Physician,Medium
+"I have morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have fever, shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have cough, vomiting.",Child Fever,Pediatrician,Medium
+"I have body ache, chills, high fever.",Flu,General Physician,Medium
+"I have chest pain, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have chest tightness, shortness of breath, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have chest pain, dizziness.",Heart Attack,Cardiologist,High
+"I have persistent cough, chest tightness, wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have headache, dizziness.",Hypertension,Cardiologist,Medium
+"I have chest pain, sweating, shortness of breath, dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have cough with phlegm, fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have nausea, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have nausea, blurred vision.",Migraine,Neurologist,Low
+"I have wheezing, persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have lethargy, vomiting.",Child Fever,Pediatrician,Medium
+"I have blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have sweating, nausea.",Heart Attack,Cardiologist,High
+"I have lethargy, cough, vomiting, high fever.",Child Fever,Pediatrician,Medium
+"I have dizziness, blurred vision, chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have chest pain, nausea, shortness of breath, dizziness, sweating.",Heart Attack,Cardiologist,High
+"I have missed period, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have sensitivity to light, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have dizziness, blurred vision, chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have excessive thirst, frequent urination, fatigue.",Diabetes,Endocrinologist,Medium
+"I have chest discomfort, headache, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have cough, lethargy, vomiting.",Child Fever,Pediatrician,Medium
+"I have cough, fatigue, body ache, chills.",Flu,General Physician,Medium
+"I have mild headache, cough, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, fever, cough with phlegm, chest pain.",Pneumonia,Pulmonologist,High
+"I have dizziness, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have cough, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have wheezing, persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have sensitivity to light, nausea, blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have wheezing, shortness of breath, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have sensitivity to light, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have headache, chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have cough, chills, high fever, body ache, fatigue.",Flu,General Physician,Medium
+"I have frequent urination, fatigue.",Diabetes,Endocrinologist,Medium
+"I have runny nose, mild headache, fever, sore throat.",Common Cold,General Physician,Low
+"I have dizziness, chest pain, nausea, sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have sweating, dizziness, chest pain, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have shortness of breath, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have red itchy rash, skin inflammation, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have fatigue, chills, high fever, body ache, cough.",Flu,General Physician,Medium
+"I have wheezing, chest tightness, shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have body ache, high fever, chills, fatigue.",Flu,General Physician,Medium
+"I have vomiting, nausea, stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have nausea, throbbing headache, blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have throbbing headache, blurred vision, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have cough, high fever, body ache, fatigue, chills.",Flu,General Physician,Medium
+"I have chest pain, sweating, nausea, shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have nausea, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, chest pain, sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have chest pain, dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have dizziness, chest discomfort, blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have chest pain, dizziness.",Heart Attack,Cardiologist,High
+"I have sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have dry skin, skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have cough, high fever.",Flu,General Physician,Medium
+"I have nausea, blurred vision, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have sensitivity to light, blurred vision, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have blurred vision, sensitivity to light, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have high fever, fatigue, cough, body ache, chills.",Flu,General Physician,Medium
+"I have dizziness, shortness of breath, chest pain, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have cough, sore throat, runny nose, fever.",Common Cold,General Physician,Low
+"I have fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have fever, cough with phlegm, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have dry skin, blisters, skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have missed period, morning sickness, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, runny nose.",Common Cold,General Physician,Low
+"I have frequent urination, fatigue, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have mild headache, fever, runny nose.",Common Cold,General Physician,Low
+"I have skin inflammation, red itchy rash, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have chills, fatigue.",Flu,General Physician,Medium
+"I have cough, lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have chest tightness, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have nausea, shortness of breath, chest pain, dizziness.",Heart Attack,Cardiologist,High
+"I have cough with phlegm, chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have dizziness, chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have wheezing, chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have blisters, dry skin, red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have fatigue, weight loss, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have shortness of breath, cough with phlegm, chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have cough, chills.",Flu,General Physician,Medium
+"I have red itchy rash, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have chest pain, shortness of breath, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have throbbing headache, blurred vision, sensitivity to light, nausea.",Migraine,Neurologist,Low
+"I have cough, high fever, diarrhea.",Child Fever,Pediatrician,Medium
+"I have dry skin, blisters, red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have skin inflammation, blisters, dry skin.",Eczema,Dermatologist,Low
+"I have nausea, mild abdominal pain, morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have high fever, body ache, fatigue, cough.",Flu,General Physician,Medium
+"I have shortness of breath, chest tightness, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have persistent cough, shortness of breath, chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have frequent urination, excessive thirst, fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have chest discomfort, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have chest pain, nausea, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have throbbing headache, sensitivity to light, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have stomach pain, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have weight loss, fatigue.",Diabetes,Endocrinologist,Medium
+"I have dry skin, blisters.",Eczema,Dermatologist,Low
+"I have high fever, fatigue, body ache, cough.",Flu,General Physician,Medium
+"I have cough, high fever, lethargy, diarrhea.",Child Fever,Pediatrician,Medium
+"I have lethargy, diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have chest tightness, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have cough with phlegm, shortness of breath, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have nausea, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have sore throat, runny nose.",Common Cold,General Physician,Low
+"I have throbbing headache, blurred vision, sensitivity to light, nausea.",Migraine,Neurologist,Low
+"I have sensitivity to light, throbbing headache, blurred vision, nausea.",Migraine,Neurologist,Low
+"I have persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have throbbing headache, blurred vision, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have fever, cough.",Common Cold,General Physician,Low
+"I have mild abdominal pain, missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have high fever, body ache, cough, chills, fatigue.",Flu,General Physician,Medium
+"I have mild headache, runny nose.",Common Cold,General Physician,Low
+"I have dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have morning sickness, missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have chills, fatigue, body ache, high fever, cough.",Flu,General Physician,Medium
+"I have fatigue, body ache, cough, high fever, chills.",Flu,General Physician,Medium
+"I have fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have runny nose, sore throat, mild headache, cough.",Common Cold,General Physician,Low
+"I have wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have missed period, nausea, morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have sore throat, runny nose.",Common Cold,General Physician,Low
+"I have fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have sore throat, mild headache.",Common Cold,General Physician,Low
+"I have runny nose, fever, sore throat, mild headache.",Common Cold,General Physician,Low
+"I have nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have cough, high fever.",Flu,General Physician,Medium
+"I have chest pain, nausea, dizziness, sweating.",Heart Attack,Cardiologist,High
+"I have chest pain, shortness of breath, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have cough, vomiting.",Child Fever,Pediatrician,Medium
+"I have mild headache, fever, cough, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have sensitivity to light, blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have frequent urination, fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have body ache, chills, high fever, fatigue.",Flu,General Physician,Medium
+"I have high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have fatigue, high fever, body ache.",Flu,General Physician,Medium
+"I have blurred vision, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have bloating, nausea, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have cough with phlegm, fever, shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have shortness of breath, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have dizziness, chest pain, shortness of breath, nausea, sweating.",Heart Attack,Cardiologist,High
+"I have sweating, dizziness, chest pain.",Heart Attack,Cardiologist,High
+"I have morning sickness, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have chest pain, shortness of breath, cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have vomiting, stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have chills, body ache.",Flu,General Physician,Medium
+"I have chest pain, sweating.",Heart Attack,Cardiologist,High
+"I have blisters, dry skin, skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have frequent urination, weight loss, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have dry skin, blisters.",Eczema,Dermatologist,Low
+"I have vomiting, bloating, stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have persistent cough, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have vomiting, bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have fever, runny nose, cough, sore throat.",Common Cold,General Physician,Low
+"I have nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have chest tightness, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have headache, dizziness.",Hypertension,Cardiologist,Medium
+"I have chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have sensitivity to light, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have cough, body ache, high fever, chills.",Flu,General Physician,Medium
+"I have blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have chest pain, nausea, sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have fatigue, excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have skin inflammation, red itchy rash, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have morning sickness, missed period, nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have fever, chest pain, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have nausea, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have dizziness, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have body ache, cough, chills, fatigue.",Flu,General Physician,Medium
+"I have nausea, throbbing headache, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have cough, lethargy.",Child Fever,Pediatrician,Medium
+"I have cough, high fever, chills.",Flu,General Physician,Medium
+"I have fever, cough with phlegm, shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have mild headache, runny nose, fever.",Common Cold,General Physician,Low
+"I have fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have weight loss, fatigue, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have throbbing headache, blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have nausea, blurred vision, throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have cough, fever.",Common Cold,General Physician,Low
+"I have chest pain, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have blisters, skin inflammation, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have throbbing headache, sensitivity to light, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have fatigue, chills, high fever.",Flu,General Physician,Medium
+"I have red itchy rash, skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have vomiting, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have sweating, dizziness, chest pain, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have wheezing, shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have persistent cough, shortness of breath, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have dry skin, red itchy rash, skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have cough, lethargy, diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have runny nose, cough, sore throat, fever, mild headache.",Common Cold,General Physician,Low
+"I have sensitivity to light, nausea.",Migraine,Neurologist,Low
+"I have sweating, shortness of breath, dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have high fever, diarrhea, lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have sweating, chest pain.",Heart Attack,Cardiologist,High
+"I have dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have cough with phlegm, shortness of breath, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have lethargy, vomiting, high fever.",Child Fever,Pediatrician,Medium
+"I have weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have dizziness, headache, chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have lethargy, vomiting, cough.",Child Fever,Pediatrician,Medium
+"I have runny nose, fever.",Common Cold,General Physician,Low
+"I have blisters, dry skin.",Eczema,Dermatologist,Low
+"I have high fever, lethargy, diarrhea.",Child Fever,Pediatrician,Medium
+"I have chest pain, fever, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have blisters, red itchy rash, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have vomiting, diarrhea, lethargy.",Child Fever,Pediatrician,Medium
+"I have chest pain, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have chest discomfort, headache, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have sweating, shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have shortness of breath, chest pain, nausea.",Heart Attack,Cardiologist,High
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have headache, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have dizziness, sweating, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have dizziness, shortness of breath, sweating, chest pain.",Heart Attack,Cardiologist,High
+"I have persistent cough, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have morning sickness, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have sensitivity to light, blurred vision, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have blurred vision, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have weight loss, frequent urination, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have cough, body ache, high fever, fatigue.",Flu,General Physician,Medium
+"I have frequent urination, excessive thirst, weight loss, fatigue.",Diabetes,Endocrinologist,Medium
+"I have mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have mild abdominal pain, missed period, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have skin inflammation, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have nausea, blurred vision, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have cough, runny nose.",Common Cold,General Physician,Low
+"I have nausea, sweating.",Heart Attack,Cardiologist,High
+"I have chills, fatigue.",Flu,General Physician,Medium
+"I have dizziness, chest discomfort, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have chest tightness, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have fatigue, high fever.",Flu,General Physician,Medium
+"I have fatigue, frequent urination, weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have dry skin, red itchy rash, skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have high fever, fatigue, body ache, cough.",Flu,General Physician,Medium
+"I have dry skin, skin inflammation, blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have sensitivity to light, throbbing headache, blurred vision.",Migraine,Neurologist,Low
+"I have blisters, red itchy rash, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have nausea, morning sickness, mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have skin inflammation, blisters, dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have bloating, nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have missed period, morning sickness, nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have excessive thirst, weight loss, fatigue, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have frequent urination, weight loss, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have chest pain, cough with phlegm, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have diarrhea, cough, vomiting.",Child Fever,Pediatrician,Medium
+"I have cough, fever, runny nose.",Common Cold,General Physician,Low
+"I have frequent urination, fatigue, weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have sore throat, runny nose.",Common Cold,General Physician,Low
+"I have high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have dizziness, blurred vision, headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have fatigue, cough, chills.",Flu,General Physician,Medium
+"I have bloating, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have high fever, body ache, fatigue, chills, cough.",Flu,General Physician,Medium
+"I have cough, body ache, fatigue, high fever, chills.",Flu,General Physician,Medium
+"I have sweating, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have missed period, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have frequent urination, fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have frequent urination, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have fatigue, weight loss, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have cough with phlegm, chest pain, fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have frequent urination, weight loss, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have fever, chest pain, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have chest pain, sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have nausea, sweating, dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have cough, lethargy, high fever, diarrhea.",Child Fever,Pediatrician,Medium
+"I have sore throat, mild headache.",Common Cold,General Physician,Low
+"I have morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have chest pain, shortness of breath, nausea.",Heart Attack,Cardiologist,High
+"I have wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have dizziness, blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have dizziness, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have body ache, chills, cough.",Flu,General Physician,Medium
+"I have throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have headache, dizziness.",Hypertension,Cardiologist,Medium
+"I have fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have mild abdominal pain, missed period, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have chest pain, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have chills, cough, fatigue, high fever, body ache.",Flu,General Physician,Medium
+"I have cough, mild headache.",Common Cold,General Physician,Low
+"I have frequent urination, weight loss, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have fatigue, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, persistent cough, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have nausea, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have wheezing, shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have runny nose, fever.",Common Cold,General Physician,Low
+"I have cough, fever.",Common Cold,General Physician,Low
+"I have morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have high fever, fatigue, cough, chills.",Flu,General Physician,Medium
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have dry skin, skin inflammation, blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have morning sickness, mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have blurred vision, nausea, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have high fever, vomiting, diarrhea.",Child Fever,Pediatrician,Medium
+"I have high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have stomach pain, nausea, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have fatigue, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have throbbing headache, blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have blisters, dry skin.",Eczema,Dermatologist,Low
+"I have cough, sore throat, runny nose.",Common Cold,General Physician,Low
+"I have fever, runny nose.",Common Cold,General Physician,Low
+"I have diarrhea, cough.",Child Fever,Pediatrician,Medium
+"I have fever, shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have nausea, missed period, morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have dry skin, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have mild headache, cough, fever.",Common Cold,General Physician,Low
+"I have nausea, bloating, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have skin inflammation, red itchy rash, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have persistent cough, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have nausea, bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have mild headache, sore throat.",Common Cold,General Physician,Low
+"I have dry skin, red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have nausea, stomach pain, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have cough, fever.",Common Cold,General Physician,Low
+"I have throbbing headache, sensitivity to light, nausea.",Migraine,Neurologist,Low
+"I have skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have weight loss, fatigue, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have missed period, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have shortness of breath, chest pain, cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have chills, body ache.",Flu,General Physician,Medium
+"I have chest discomfort, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have skin inflammation, red itchy rash, blisters, dry skin.",Eczema,Dermatologist,Low
+"I have dry skin, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have weight loss, frequent urination, fatigue.",Diabetes,Endocrinologist,Medium
+"I have nausea, morning sickness, missed period, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have dry skin, red itchy rash, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have lethargy, cough, diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have cough, runny nose, fever, mild headache.",Common Cold,General Physician,Low
+"I have vomiting, bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have vomiting, high fever, lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, chest tightness, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have shortness of breath, fever, cough with phlegm, chest pain.",Pneumonia,Pulmonologist,High
+"I have sweating, nausea, shortness of breath, dizziness, chest pain.",Heart Attack,Cardiologist,High
+"I have high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have fever, chest pain, shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have frequent urination, weight loss, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have missed period, mild abdominal pain, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have sweating, chest pain, dizziness, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have fatigue, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have sweating, nausea, shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have blurred vision, chest discomfort, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have dizziness, blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have excessive thirst, frequent urination, fatigue.",Diabetes,Endocrinologist,Medium
+"I have blisters, red itchy rash, dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have runny nose, sore throat, fever.",Common Cold,General Physician,Low
+"I have blisters, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have vomiting, stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have chills, fatigue.",Flu,General Physician,Medium
+"I have vomiting, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have fever, runny nose, sore throat, cough, mild headache.",Common Cold,General Physician,Low
+"I have sweating, chest pain, dizziness.",Heart Attack,Cardiologist,High
+"I have nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have wheezing, persistent cough, chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have blurred vision, nausea, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have wheezing, shortness of breath, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have vomiting, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have blurred vision, nausea.",Migraine,Neurologist,Low
+"I have excessive thirst, frequent urination, fatigue.",Diabetes,Endocrinologist,Medium
+"I have missed period, mild abdominal pain, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, blurred vision.",Migraine,Neurologist,Low
+"I have body ache, high fever, chills.",Flu,General Physician,Medium
+"I have bloating, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have chest tightness, persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have frequent urination, weight loss, fatigue.",Diabetes,Endocrinologist,Medium
+"I have excessive thirst, weight loss, fatigue.",Diabetes,Endocrinologist,Medium
+"I have blurred vision, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have fever, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have cough, lethargy, vomiting.",Child Fever,Pediatrician,Medium
+"I have chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have dizziness, blurred vision, headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have sensitivity to light, nausea, throbbing headache, blurred vision.",Migraine,Neurologist,Low
+"I have sensitivity to light, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have dry skin, skin inflammation, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have red itchy rash, blisters, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have nausea, sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have runny nose, mild headache.",Common Cold,General Physician,Low
+"I have nausea, sensitivity to light, blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have shortness of breath, sweating, nausea, chest pain, dizziness.",Heart Attack,Cardiologist,High
+"I have dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have nausea, throbbing headache, blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have chest pain, shortness of breath, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have fatigue, high fever, chills.",Flu,General Physician,Medium
+"I have throbbing headache, blurred vision.",Migraine,Neurologist,Low
+"I have nausea, sweating.",Heart Attack,Cardiologist,High
+"I have high fever, body ache.",Flu,General Physician,Medium
+"I have nausea, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have shortness of breath, sweating, chest pain, dizziness.",Heart Attack,Cardiologist,High
+"I have excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have cough, body ache.",Flu,General Physician,Medium
+"I have weight loss, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have fatigue, weight loss, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have fatigue, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have frequent urination, weight loss, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have nausea, blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have shortness of breath, cough with phlegm, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have sweating, shortness of breath, nausea, chest pain.",Heart Attack,Cardiologist,High
+"I have skin inflammation, blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have shortness of breath, chest tightness, persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have fever, shortness of breath, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have high fever, cough, vomiting.",Child Fever,Pediatrician,Medium
+"I have nausea, shortness of breath, dizziness, sweating, chest pain.",Heart Attack,Cardiologist,High
+"I have fatigue, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have dry skin, red itchy rash, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, sensitivity to light, throbbing headache, blurred vision.",Migraine,Neurologist,Low
+"I have cough, body ache, high fever, fatigue, chills.",Flu,General Physician,Medium
+"I have chest pain, sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have vomiting, diarrhea.",Child Fever,Pediatrician,Medium
+"I have cough, vomiting.",Child Fever,Pediatrician,Medium
+"I have missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have headache, dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have dry skin, red itchy rash, skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have mild abdominal pain, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have bloating, stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have high fever, vomiting, cough, diarrhea.",Child Fever,Pediatrician,Medium
+"I have runny nose, sore throat, fever.",Common Cold,General Physician,Low
+"I have sweating, nausea, shortness of breath, chest pain.",Heart Attack,Cardiologist,High
+"I have red itchy rash, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have cough, lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have blurred vision, nausea.",Migraine,Neurologist,Low
+"I have lethargy, diarrhea, cough, high fever.",Child Fever,Pediatrician,Medium
+"I have runny nose, sore throat, mild headache.",Common Cold,General Physician,Low
+"I have body ache, fatigue, cough, high fever, chills.",Flu,General Physician,Medium
+"I have weight loss, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have red itchy rash, dry skin, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have runny nose, mild headache, fever, cough.",Common Cold,General Physician,Low
+"I have dizziness, nausea, chest pain, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have chest discomfort, headache, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have chest pain, shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have lethargy, high fever, vomiting, diarrhea.",Child Fever,Pediatrician,Medium
+"I have stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have fatigue, frequent urination, weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have lethargy, diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have cough, fever, mild headache, sore throat.",Common Cold,General Physician,Low
+"I have high fever, vomiting, lethargy.",Child Fever,Pediatrician,Medium
+"I have nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have nausea, vomiting, stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have fatigue, high fever.",Flu,General Physician,Medium
+"I have sweating, shortness of breath, chest pain, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have cough with phlegm, fever, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have dizziness, chest discomfort, blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have cough with phlegm, chest pain.",Pneumonia,Pulmonologist,High
+"I have weight loss, fatigue, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have sensitivity to light, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have diarrhea, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have shortness of breath, chest pain, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have nausea, missed period, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have blisters, red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have lethargy, cough, vomiting.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, cough with phlegm, chest pain.",Pneumonia,Pulmonologist,High
+"I have dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have body ache, high fever, fatigue.",Flu,General Physician,Medium
+"I have lethargy, diarrhea, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have missed period, morning sickness, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have shortness of breath, cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have chest pain, nausea.",Heart Attack,Cardiologist,High
+"I have persistent cough, wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have runny nose, fever, sore throat, cough.",Common Cold,General Physician,Low
+"I have chest tightness, shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have mild headache, sore throat, fever, cough.",Common Cold,General Physician,Low
+"I have vomiting, stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have missed period, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have cough, fatigue, body ache, high fever, chills.",Flu,General Physician,Medium
+"I have lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have sensitivity to light, blurred vision, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have mild headache, sore throat.",Common Cold,General Physician,Low
+"I have blurred vision, sensitivity to light, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have chest pain, cough with phlegm, fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have sweating, chest pain, shortness of breath.",Heart Attack,Cardiologist,High
+"I have skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have nausea, blurred vision, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have chest pain, shortness of breath, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have weight loss, fatigue, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have fever, mild headache.",Common Cold,General Physician,Low
+"I have lethargy, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have dry skin, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have chest pain, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have red itchy rash, dry skin, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have chest pain, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have body ache, cough, high fever, fatigue, chills.",Flu,General Physician,Medium
+"I have blurred vision, headache, dizziness.",Hypertension,Cardiologist,Medium
+"I have headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have high fever, vomiting, lethargy.",Child Fever,Pediatrician,Medium
+"I have runny nose, sore throat, cough.",Common Cold,General Physician,Low
+"I have sweating, chest pain, nausea.",Heart Attack,Cardiologist,High
+"I have morning sickness, nausea, mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have dizziness, nausea, sweating.",Heart Attack,Cardiologist,High
+"I have nausea, morning sickness, missed period, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have fatigue, excessive thirst, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have mild headache, cough, runny nose.",Common Cold,General Physician,Low
+"I have cough, mild headache, runny nose.",Common Cold,General Physician,Low
+"I have red itchy rash, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have sweating, shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have cough, fatigue, chills, body ache, high fever.",Flu,General Physician,Medium
+"I have missed period, morning sickness, nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have sore throat, fever, runny nose, cough.",Common Cold,General Physician,Low
+"I have high fever, fatigue, chills.",Flu,General Physician,Medium
+"I have vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have fatigue, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have nausea, bloating, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have cough, runny nose, mild headache, fever, sore throat.",Common Cold,General Physician,Low
+"I have sore throat, cough, mild headache.",Common Cold,General Physician,Low
+"I have bloating, stomach pain, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have cough, diarrhea, vomiting, lethargy.",Child Fever,Pediatrician,Medium
+"I have chest tightness, wheezing, shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have chest tightness, wheezing, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have chills, fatigue, high fever, cough.",Flu,General Physician,Medium
+"I have high fever, lethargy.",Child Fever,Pediatrician,Medium
+"I have nausea, missed period, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have chest tightness, shortness of breath, persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have diarrhea, cough.",Child Fever,Pediatrician,Medium
+"I have chest pain, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have cough, vomiting, diarrhea.",Child Fever,Pediatrician,Medium
+"I have mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have chills, fatigue.",Flu,General Physician,Medium
+"I have fatigue, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have persistent cough, chest tightness, wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have red itchy rash, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have nausea, blurred vision.",Migraine,Neurologist,Low
+"I have diarrhea, cough, vomiting, lethargy.",Child Fever,Pediatrician,Medium
+"I have wheezing, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have frequent urination, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have skin inflammation, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have body ache, fatigue, high fever, cough, chills.",Flu,General Physician,Medium
+"I have weight loss, fatigue, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, chest tightness, persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have cough, fatigue, body ache, high fever, chills.",Flu,General Physician,Medium
+"I have body ache, chills, cough, fatigue.",Flu,General Physician,Medium
+"I have frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have dizziness, blurred vision, chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have cough with phlegm, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have body ache, chills, cough.",Flu,General Physician,Medium
+"I have skin inflammation, red itchy rash, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have missed period, nausea, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have body ache, cough, chills, high fever.",Flu,General Physician,Medium
+"I have persistent cough, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have cough, mild headache, sore throat, runny nose.",Common Cold,General Physician,Low
+"I have chills, high fever, body ache, fatigue, cough.",Flu,General Physician,Medium
+"I have sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have fever, cough, mild headache.",Common Cold,General Physician,Low
+"I have sweating, chest pain, nausea.",Heart Attack,Cardiologist,High
+"I have nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have persistent cough, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have diarrhea, cough.",Child Fever,Pediatrician,Medium
+"I have nausea, throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have chest discomfort, headache, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have blurred vision, dizziness, headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have diarrhea, lethargy.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have stomach pain, bloating, nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have diarrhea, lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have cough, high fever, fatigue, chills, body ache.",Flu,General Physician,Medium
+"I have mild headache, sore throat.",Common Cold,General Physician,Low
+"I have cough, fatigue, high fever.",Flu,General Physician,Medium
+"I have chest discomfort, headache, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have weight loss, excessive thirst, fatigue, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have missed period, morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have diarrhea, vomiting, high fever, cough.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, chest pain, nausea, dizziness, sweating.",Heart Attack,Cardiologist,High
+"I have nausea, sensitivity to light, blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have vomiting, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have vomiting, diarrhea, lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have sweating, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have chest discomfort, dizziness, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have nausea, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have vomiting, nausea, stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have high fever, cough, diarrhea.",Child Fever,Pediatrician,Medium
+"I have blurred vision, nausea.",Migraine,Neurologist,Low
+"I have shortness of breath, chest pain, cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have nausea, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have nausea, chest pain, dizziness, sweating.",Heart Attack,Cardiologist,High
+"I have nausea, sweating, dizziness, chest pain, shortness of breath.",Heart Attack,Cardiologist,High
+"I have mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have high fever, fatigue, cough, chills.",Flu,General Physician,Medium
+"I have sensitivity to light, throbbing headache, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have red itchy rash, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have chest pain, nausea, shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, sore throat, runny nose, mild headache, fever.",Common Cold,General Physician,Low
+"I have nausea, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have blisters, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have chest tightness, wheezing, shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have nausea, bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have chills, high fever, body ache, fatigue, cough.",Flu,General Physician,Medium
+"I have fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have dizziness, blurred vision, chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have stomach pain, bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have frequent urination, fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have chest pain, sweating, dizziness, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have runny nose, mild headache.",Common Cold,General Physician,Low
+"I have diarrhea, cough, vomiting, high fever.",Child Fever,Pediatrician,Medium
+"I have vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have blurred vision, dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have throbbing headache, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have cough, fatigue.",Flu,General Physician,Medium
+"I have shortness of breath, persistent cough, chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have bloating, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have blisters, red itchy rash, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have frequent urination, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have fever, shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have wheezing, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have lethargy, diarrhea, high fever, cough.",Child Fever,Pediatrician,Medium
+"I have dizziness, shortness of breath, nausea, sweating, chest pain.",Heart Attack,Cardiologist,High
+"I have throbbing headache, nausea, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have chest discomfort, blurred vision, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have blurred vision, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have runny nose, mild headache, fever, cough, sore throat.",Common Cold,General Physician,Low
+"I have headache, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have dizziness, headache, chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have chills, high fever, fatigue, cough.",Flu,General Physician,Medium
+"I have weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have chest discomfort, headache, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have stomach pain, vomiting, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have fever, runny nose.",Common Cold,General Physician,Low
+"I have nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have excessive thirst, fatigue, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have diarrhea, vomiting, high fever.",Child Fever,Pediatrician,Medium
+"I have diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have fatigue, chills, high fever, body ache.",Flu,General Physician,Medium
+"I have mild abdominal pain, nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have throbbing headache, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have weight loss, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have blurred vision, nausea, throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have nausea, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have runny nose, cough, mild headache, sore throat, fever.",Common Cold,General Physician,Low
+"I have fever, cough with phlegm, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have lethargy, cough, diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have high fever, body ache, fatigue, cough.",Flu,General Physician,Medium
+"I have dizziness, chest pain, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have headache, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have sensitivity to light, throbbing headache, blurred vision, nausea.",Migraine,Neurologist,Low
+"I have nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have chest discomfort, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have cough, chills, high fever, body ache.",Flu,General Physician,Medium
+"I have sensitivity to light, nausea, blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have fatigue, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have skin inflammation, blisters, dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have high fever, chills.",Flu,General Physician,Medium
+"I have vomiting, stomach pain, bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have shortness of breath, dizziness, sweating, nausea, chest pain.",Heart Attack,Cardiologist,High
+"I have cough, fever.",Common Cold,General Physician,Low
+"I have blurred vision, nausea.",Migraine,Neurologist,Low
+"I have bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have shortness of breath, chest pain, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have nausea, vomiting, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have missed period, nausea, morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have morning sickness, missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have blisters, skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have persistent cough, wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have red itchy rash, skin inflammation, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have vomiting, cough, lethargy.",Child Fever,Pediatrician,Medium
+"I have dry skin, blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have fatigue, high fever, cough.",Flu,General Physician,Medium
+"I have persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have stomach pain, vomiting, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have skin inflammation, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have throbbing headache, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have cough, vomiting, diarrhea.",Child Fever,Pediatrician,Medium
+"I have fatigue, body ache, chills, high fever.",Flu,General Physician,Medium
+"I have sore throat, cough, mild headache, fever, runny nose.",Common Cold,General Physician,Low
+"I have cough with phlegm, fever, shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have blurred vision, nausea, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have dizziness, chest discomfort, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have fatigue, chills, cough.",Flu,General Physician,Medium
+"I have sweating, chest pain, shortness of breath.",Heart Attack,Cardiologist,High
+"I have sweating, shortness of breath, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have headache, dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have weight loss, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have wheezing, chest tightness, shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have shortness of breath, nausea, chest pain, sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have mild headache, cough, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have shortness of breath, wheezing, persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have dry skin, blisters.",Eczema,Dermatologist,Low
+"I have vomiting, bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have throbbing headache, blurred vision, nausea.",Migraine,Neurologist,Low
+"I have diarrhea, high fever, vomiting, cough.",Child Fever,Pediatrician,Medium
+"I have runny nose, cough, mild headache, fever.",Common Cold,General Physician,Low
+"I have dry skin, red itchy rash, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have blisters, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have high fever, lethargy.",Child Fever,Pediatrician,Medium
+"I have mild headache, fever, sore throat.",Common Cold,General Physician,Low
+"I have fatigue, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have fever, cough with phlegm, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have fatigue, frequent urination, weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have blisters, skin inflammation, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have mild abdominal pain, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have blisters, dry skin, red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have wheezing, persistent cough, chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have red itchy rash, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have blisters, red itchy rash, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have cough, lethargy, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have sweating, nausea, chest pain, shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have cough, fatigue, high fever, body ache.",Flu,General Physician,Medium
+"I have shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have cough, chills.",Flu,General Physician,Medium
+"I have throbbing headache, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have dry skin, skin inflammation, blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, morning sickness, missed period, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have fatigue, cough, body ache.",Flu,General Physician,Medium
+"I have blurred vision, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have vomiting, nausea, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have diarrhea, vomiting, cough.",Child Fever,Pediatrician,Medium
+"I have fatigue, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have blisters, dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have chills, high fever, cough, body ache.",Flu,General Physician,Medium
+"I have wheezing, shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have chills, cough.",Flu,General Physician,Medium
+"I have nausea, shortness of breath, sweating, chest pain.",Heart Attack,Cardiologist,High
+"I have diarrhea, lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have high fever, cough, body ache, chills.",Flu,General Physician,Medium
+"I have shortness of breath, persistent cough, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have nausea, throbbing headache, blurred vision.",Migraine,Neurologist,Low
+"I have chest pain, sweating, shortness of breath, dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have cough, vomiting, diarrhea.",Child Fever,Pediatrician,Medium
+"I have skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have nausea, mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have chest discomfort, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, chest pain, cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have weight loss, frequent urination, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have fatigue, chills, cough, high fever, body ache.",Flu,General Physician,Medium
+"I have red itchy rash, blisters, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have headache, dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have throbbing headache, blurred vision.",Migraine,Neurologist,Low
+"I have blurred vision, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have cough with phlegm, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have high fever, cough.",Flu,General Physician,Medium
+"I have diarrhea, vomiting, lethargy.",Child Fever,Pediatrician,Medium
+"I have wheezing, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have diarrhea, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have sore throat, runny nose, cough, fever.",Common Cold,General Physician,Low
+"I have blisters, red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have throbbing headache, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have dizziness, sweating, chest pain, nausea.",Heart Attack,Cardiologist,High
+"I have chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have chest pain, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have body ache, cough, fatigue, high fever.",Flu,General Physician,Medium
+"I have fatigue, weight loss, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have high fever, fatigue, body ache, chills.",Flu,General Physician,Medium
+"I have chest pain, shortness of breath, dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have fever, cough.",Common Cold,General Physician,Low
+"I have missed period, morning sickness, nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have wheezing, shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have mild abdominal pain, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have sweating, nausea.",Heart Attack,Cardiologist,High
+"I have fever, cough, sore throat, mild headache.",Common Cold,General Physician,Low
+"I have lethargy, high fever, diarrhea, vomiting.",Child Fever,Pediatrician,Medium
+"I have chest discomfort, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have high fever, chills, cough, fatigue, body ache.",Flu,General Physician,Medium
+"I have dry skin, blisters.",Eczema,Dermatologist,Low
+"I have wheezing, shortness of breath, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have stomach pain, nausea, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have chest pain, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have body ache, high fever.",Flu,General Physician,Medium
+"I have dry skin, skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have dizziness, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have persistent cough, wheezing, shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have cough, fever, mild headache, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have cough, high fever.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, persistent cough, chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have blisters, skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have dizziness, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have chest pain, sweating, dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have cough, runny nose.",Common Cold,General Physician,Low
+"I have mild abdominal pain, nausea, morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have shortness of breath, wheezing.",Asthma,Pulmonologist,Medium
+"I have high fever, body ache, fatigue.",Flu,General Physician,Medium
+"I have throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have cough, sore throat, runny nose.",Common Cold,General Physician,Low
+"I have diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have mild headache, sore throat.",Common Cold,General Physician,Low
+"I have high fever, vomiting, lethargy, diarrhea.",Child Fever,Pediatrician,Medium
+"I have red itchy rash, dry skin, skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have fatigue, excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have lethargy, diarrhea, vomiting, cough.",Child Fever,Pediatrician,Medium
+"I have mild headache, fever.",Common Cold,General Physician,Low
+"I have blurred vision, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have missed period, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have chest tightness, persistent cough, wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have fatigue, high fever, body ache, chills, cough.",Flu,General Physician,Medium
+"I have headache, chest discomfort, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have dizziness, shortness of breath, sweating, chest pain, nausea.",Heart Attack,Cardiologist,High
+"I have vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have shortness of breath, dizziness, chest pain, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have nausea, sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have fever, sore throat.",Common Cold,General Physician,Low
+"I have dizziness, blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have skin inflammation, dry skin, blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have blurred vision, headache, dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have runny nose, mild headache.",Common Cold,General Physician,Low
+"I have mild headache, sore throat, runny nose, cough, fever.",Common Cold,General Physician,Low
+"I have blurred vision, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have skin inflammation, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have shortness of breath, chest pain, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have blurred vision, throbbing headache, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have nausea, stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have dry skin, red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have frequent urination, weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have blisters, dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have chest pain, dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have dizziness, nausea, chest pain, sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have sensitivity to light, nausea.",Migraine,Neurologist,Low
+"I have missed period, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have fever, mild headache.",Common Cold,General Physician,Low
+"I have cough with phlegm, chest pain.",Pneumonia,Pulmonologist,High
+"I have chest tightness, shortness of breath, persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have sore throat, runny nose, mild headache, cough, fever.",Common Cold,General Physician,Low
+"I have nausea, bloating, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have frequent urination, fatigue, weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have fatigue, excessive thirst, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have vomiting, nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have fatigue, excessive thirst, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have high fever, cough, chills.",Flu,General Physician,Medium
+"I have nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have high fever, body ache, fatigue, cough, chills.",Flu,General Physician,Medium
+"I have nausea, morning sickness, missed period, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have blisters, dry skin.",Eczema,Dermatologist,Low
+"I have body ache, cough, high fever, fatigue.",Flu,General Physician,Medium
+"I have cough, fatigue, chills.",Flu,General Physician,Medium
+"I have wheezing, persistent cough, shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have vomiting, diarrhea, lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have diarrhea, vomiting, high fever, lethargy.",Child Fever,Pediatrician,Medium
+"I have stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have wheezing, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have mild headache, sore throat, fever.",Common Cold,General Physician,Low
+"I have blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have fatigue, excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have fatigue, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have fatigue, cough, high fever.",Flu,General Physician,Medium
+"I have chest discomfort, dizziness, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have nausea, morning sickness, missed period, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have cough, fever, mild headache.",Common Cold,General Physician,Low
+"I have bloating, nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have nausea, sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have weight loss, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have sweating, dizziness, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have blurred vision, sensitivity to light, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have mild headache, sore throat, fever.",Common Cold,General Physician,Low
+"I have body ache, chills, fatigue, cough, high fever.",Flu,General Physician,Medium
+"I have headache, blurred vision, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have nausea, stomach pain, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have weight loss, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have persistent cough, shortness of breath, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have vomiting, bloating, stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have morning sickness, missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have high fever, cough, diarrhea.",Child Fever,Pediatrician,Medium
+"I have runny nose, mild headache, sore throat.",Common Cold,General Physician,Low
+"I have chest tightness, wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have shortness of breath, cough with phlegm, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have red itchy rash, blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have chest tightness, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have stomach pain, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have blisters, dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have stomach pain, vomiting, bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have wheezing, persistent cough, chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have chills, body ache, cough, fatigue.",Flu,General Physician,Medium
+"I have blurred vision, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have sore throat, cough, runny nose.",Common Cold,General Physician,Low
+"I have persistent cough, wheezing, chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have nausea, stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have runny nose, sore throat, cough, mild headache.",Common Cold,General Physician,Low
+"I have diarrhea, vomiting.",Child Fever,Pediatrician,Medium
+"I have chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have fever, cough, runny nose, mild headache.",Common Cold,General Physician,Low
+"I have mild abdominal pain, nausea, missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have sore throat, cough.",Common Cold,General Physician,Low
+"I have fatigue, body ache, cough, chills, high fever.",Flu,General Physician,Medium
+"I have shortness of breath, chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have vomiting, nausea, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have cough with phlegm, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have fever, cough with phlegm, shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have diarrhea, cough, high fever, lethargy.",Child Fever,Pediatrician,Medium
+"I have fever, sore throat.",Common Cold,General Physician,Low
+"I have lethargy, vomiting.",Child Fever,Pediatrician,Medium
+"I have excessive thirst, weight loss, frequent urination, fatigue.",Diabetes,Endocrinologist,Medium
+"I have dry skin, blisters.",Eczema,Dermatologist,Low
+"I have blisters, skin inflammation.",Eczema,Dermatologist,Low
+"I have morning sickness, missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have headache, dizziness, chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have blisters, skin inflammation, dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have cough, sore throat, mild headache, runny nose.",Common Cold,General Physician,Low
+"I have chest pain, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have runny nose, cough, sore throat, fever, mild headache.",Common Cold,General Physician,Low
+"I have frequent urination, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have stomach pain, bloating, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have blurred vision, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have bloating, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have high fever, cough.",Child Fever,Pediatrician,Medium
+"I have nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have fatigue, high fever, chills, cough.",Flu,General Physician,Medium
+"I have cough, fatigue, body ache, chills.",Flu,General Physician,Medium
+"I have nausea, shortness of breath, sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have fatigue, high fever, chills.",Flu,General Physician,Medium
+"I have blisters, dry skin, skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have blurred vision, dizziness, headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have high fever, lethargy.",Child Fever,Pediatrician,Medium
+"I have nausea, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have throbbing headache, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have bloating, vomiting, stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have chest tightness, persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have morning sickness, missed period, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have chest pain, shortness of breath, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have nausea, bloating, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have sweating, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have nausea, missed period, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have sensitivity to light, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have headache, chest discomfort, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have wheezing, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have chest discomfort, dizziness, blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have chest tightness, shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have nausea, vomiting, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have body ache, chills.",Flu,General Physician,Medium
+"I have morning sickness, mild abdominal pain, nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have shortness of breath, chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have chest discomfort, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have mild headache, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have cough, high fever, lethargy.",Child Fever,Pediatrician,Medium
+"I have missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have skin inflammation, blisters, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have fever, mild headache, sore throat, runny nose.",Common Cold,General Physician,Low
+"I have vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have mild headache, sore throat.",Common Cold,General Physician,Low
+"I have weight loss, frequent urination, excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have body ache, cough.",Flu,General Physician,Medium
+"I have fatigue, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have sweating, shortness of breath, chest pain, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have nausea, chest pain, sweating, dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have missed period, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have blurred vision, dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have weight loss, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have diarrhea, high fever, cough.",Child Fever,Pediatrician,Medium
+"I have wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have chest tightness, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have cough, chills.",Flu,General Physician,Medium
+"I have dizziness, nausea, sweating, shortness of breath, chest pain.",Heart Attack,Cardiologist,High
+"I have cough, vomiting, lethargy, diarrhea.",Child Fever,Pediatrician,Medium
+"I have nausea, blurred vision, throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have sore throat, fever, runny nose, cough, mild headache.",Common Cold,General Physician,Low
+"I have dry skin, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have blurred vision, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have missed period, morning sickness, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have stomach pain, vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have excessive thirst, weight loss, fatigue.",Diabetes,Endocrinologist,Medium
+"I have diarrhea, lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have cough, fatigue.",Flu,General Physician,Medium
+"I have blurred vision, throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have blisters, skin inflammation, red itchy rash, dry skin.",Eczema,Dermatologist,Low
+"I have diarrhea, lethargy, vomiting, cough.",Child Fever,Pediatrician,Medium
+"I have chest pain, sweating, shortness of breath, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have persistent cough, wheezing, shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have throbbing headache, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have body ache, fatigue, chills.",Flu,General Physician,Medium
+"I have shortness of breath, persistent cough, chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have persistent cough, wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have sweating, chest pain, shortness of breath, dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have cough, diarrhea, lethargy.",Child Fever,Pediatrician,Medium
+"I have vomiting, high fever.",Child Fever,Pediatrician,Medium
+"I have persistent cough, shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have body ache, chills, high fever, fatigue.",Flu,General Physician,Medium
+"I have body ache, chills.",Flu,General Physician,Medium
+"I have throbbing headache, blurred vision, nausea.",Migraine,Neurologist,Low
+"I have fatigue, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have bloating, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have sensitivity to light, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have blurred vision, headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have cough, vomiting.",Child Fever,Pediatrician,Medium
+"I have frequent urination, fatigue, excessive thirst, weight loss.",Diabetes,Endocrinologist,Medium
+"I have fever, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have skin inflammation, red itchy rash, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have cough with phlegm, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have chest tightness, wheezing.",Asthma,Pulmonologist,Medium
+"I have mild abdominal pain, missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have lethargy, high fever, cough, diarrhea.",Child Fever,Pediatrician,Medium
+"I have persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have cough, chills, high fever.",Flu,General Physician,Medium
+"I have shortness of breath, sweating, nausea.",Heart Attack,Cardiologist,High
+"I have chest tightness, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have skin inflammation, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have blurred vision, dizziness, chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have mild headache, fever.",Common Cold,General Physician,Low
+"I have chest pain, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have chest pain, fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have nausea, morning sickness, mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have nausea, throbbing headache, blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have diarrhea, cough, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have blurred vision, nausea, sensitivity to light, throbbing headache.",Migraine,Neurologist,Low
+"I have chills, body ache, cough.",Flu,General Physician,Medium
+"I have red itchy rash, dry skin, skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have weight loss, frequent urination, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have nausea, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have mild abdominal pain, missed period, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have dizziness, nausea, sweating, chest pain, shortness of breath.",Heart Attack,Cardiologist,High
+"I have shortness of breath, nausea, dizziness.",Heart Attack,Cardiologist,High
+"I have chest pain, shortness of breath, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, fever, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have blurred vision, sensitivity to light, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have high fever, chills, body ache, fatigue.",Flu,General Physician,Medium
+"I have frequent urination, fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have fatigue, cough.",Flu,General Physician,Medium
+"I have shortness of breath, cough with phlegm, chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have nausea, throbbing headache, blurred vision.",Migraine,Neurologist,Low
+"I have missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have weight loss, fatigue, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have sensitivity to light, blurred vision, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have frequent urination, fatigue.",Diabetes,Endocrinologist,Medium
+"I have nausea, missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, sore throat.",Common Cold,General Physician,Low
+"I have nausea, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have throbbing headache, nausea, blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have stomach pain, bloating, nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have fever, chest pain, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have fever, chest pain, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have missed period, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, chills, fatigue, body ache.",Flu,General Physician,Medium
+"I have skin inflammation, blisters, dry skin.",Eczema,Dermatologist,Low
+"I have shortness of breath, dizziness, nausea, chest pain, sweating.",Heart Attack,Cardiologist,High
+"I have wheezing, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have bloating, nausea, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have blurred vision, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have fever, sore throat, cough, runny nose.",Common Cold,General Physician,Low
+"I have fever, chest pain, shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have mild headache, cough.",Common Cold,General Physician,Low
+"I have morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have blisters, skin inflammation, dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have chest pain, dizziness, sweating, shortness of breath, nausea.",Heart Attack,Cardiologist,High
+"I have bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have headache, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have sensitivity to light, blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have cough with phlegm, shortness of breath, chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have nausea, shortness of breath, sweating, dizziness, chest pain.",Heart Attack,Cardiologist,High
+"I have vomiting, nausea, stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have fatigue, weight loss, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have diarrhea, lethargy, vomiting.",Child Fever,Pediatrician,Medium
+"I have morning sickness, missed period, nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have fever, sore throat.",Common Cold,General Physician,Low
+"I have headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have chest discomfort, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have mild headache, sore throat, fever, runny nose, cough.",Common Cold,General Physician,Low
+"I have shortness of breath, chest pain, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have sore throat, fever.",Common Cold,General Physician,Low
+"I have blurred vision, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have red itchy rash, dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have nausea, blurred vision, throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have dizziness, blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have sweating, nausea, chest pain, shortness of breath.",Heart Attack,Cardiologist,High
+"I have cough, body ache, fatigue, high fever, chills.",Flu,General Physician,Medium
+"I have diarrhea, lethargy.",Child Fever,Pediatrician,Medium
+"I have cough, high fever, chills.",Flu,General Physician,Medium
+"I have diarrhea, high fever, cough, lethargy.",Child Fever,Pediatrician,Medium
+"I have cough, mild headache, runny nose, fever, sore throat.",Common Cold,General Physician,Low
+"I have cough, lethargy.",Child Fever,Pediatrician,Medium
+"I have chest discomfort, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have chest pain, fever, shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have red itchy rash, dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have red itchy rash, blisters, dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have chest discomfort, blurred vision, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have red itchy rash, skin inflammation, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have wheezing, persistent cough, chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have headache, dizziness.",Hypertension,Cardiologist,Medium
+"I have cough, mild headache.",Common Cold,General Physician,Low
+"I have fatigue, high fever, body ache.",Flu,General Physician,Medium
+"I have cough, chills.",Flu,General Physician,Medium
+"I have throbbing headache, nausea, blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have persistent cough, wheezing, shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have weight loss, fatigue.",Diabetes,Endocrinologist,Medium
+"I have mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have fatigue, excessive thirst, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have nausea, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have chest discomfort, blurred vision, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have vomiting, bloating.",Gastritis,Gastroenterologist,Medium
+"I have vomiting, bloating, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have sweating, nausea, chest pain, dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have fatigue, cough, body ache, chills, high fever.",Flu,General Physician,Medium
+"I have dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have fatigue, weight loss, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have dizziness, nausea, shortness of breath, chest pain, sweating.",Heart Attack,Cardiologist,High
+"I have sweating, chest pain, dizziness, nausea, shortness of breath.",Heart Attack,Cardiologist,High
+"I have runny nose, fever, mild headache.",Common Cold,General Physician,Low
+"I have mild abdominal pain, missed period, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, fatigue, chills, high fever, body ache.",Flu,General Physician,Medium
+"I have sensitivity to light, nausea.",Migraine,Neurologist,Low
+"I have stomach pain, nausea, bloating, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have fever, runny nose, cough.",Common Cold,General Physician,Low
+"I have dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have chest discomfort, blurred vision, dizziness, headache.",Hypertension,Cardiologist,Medium
+"I have vomiting, diarrhea, high fever, cough.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have vomiting, cough, lethargy, diarrhea.",Child Fever,Pediatrician,Medium
+"I have blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have cough, runny nose, sore throat, mild headache.",Common Cold,General Physician,Low
+"I have cough, mild headache, runny nose.",Common Cold,General Physician,Low
+"I have nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have high fever, body ache, cough, chills.",Flu,General Physician,Medium
+"I have shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have fatigue, chills, body ache, cough.",Flu,General Physician,Medium
+"I have sore throat, runny nose, fever, mild headache.",Common Cold,General Physician,Low
+"I have chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have mild abdominal pain, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have vomiting, diarrhea, high fever.",Child Fever,Pediatrician,Medium
+"I have fatigue, frequent urination, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have fatigue, cough, chills.",Flu,General Physician,Medium
+"I have sore throat, fever.",Common Cold,General Physician,Low
+"I have sensitivity to light, blurred vision, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have blisters, dry skin, skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have fatigue, body ache.",Flu,General Physician,Medium
+"I have fever, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have bloating, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have throbbing headache, sensitivity to light, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have nausea, missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, fever, sore throat, runny nose, mild headache.",Common Cold,General Physician,Low
+"I have body ache, cough, high fever, fatigue, chills.",Flu,General Physician,Medium
+"I have nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have red itchy rash, skin inflammation.",Eczema,Dermatologist,Low
+"I have stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have body ache, high fever.",Flu,General Physician,Medium
+"I have mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have cough with phlegm, shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have fever, shortness of breath, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have cough with phlegm, chest pain, fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have cough, fever, runny nose.",Common Cold,General Physician,Low
+"I have vomiting, diarrhea, lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have chest pain, cough with phlegm, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have high fever, chills, body ache.",Flu,General Physician,Medium
+"I have throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have missed period, morning sickness, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have shortness of breath, chest tightness, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have fatigue, excessive thirst, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have cough, diarrhea, lethargy, high fever.",Child Fever,Pediatrician,Medium
+"I have nausea, bloating, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have high fever, cough.",Child Fever,Pediatrician,Medium
+"I have cough with phlegm, shortness of breath, chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have shortness of breath, sweating, chest pain, nausea.",Heart Attack,Cardiologist,High
+"I have nausea, sensitivity to light, blurred vision, throbbing headache.",Migraine,Neurologist,Low
+"I have morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have fatigue, high fever.",Flu,General Physician,Medium
+"I have blurred vision, headache, chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have wheezing, chest tightness, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have chills, fatigue, cough.",Flu,General Physician,Medium
+"I have fever, chest pain, cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have skin inflammation, dry skin, blisters.",Eczema,Dermatologist,Low
+"I have persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have dry skin, skin inflammation, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have body ache, fatigue.",Flu,General Physician,Medium
+"I have chills, fatigue.",Flu,General Physician,Medium
+"I have cough, fatigue, chills, body ache.",Flu,General Physician,Medium
+"I have cough, lethargy, high fever, diarrhea.",Child Fever,Pediatrician,Medium
+"I have dry skin, blisters, skin inflammation, red itchy rash.",Eczema,Dermatologist,Low
+"I have fever, cough with phlegm, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, chest pain.",Heart Attack,Cardiologist,High
+"I have mild headache, fever, cough.",Common Cold,General Physician,Low
+"I have headache, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have wheezing, shortness of breath, persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have bloating, nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have sensitivity to light, throbbing headache, nausea, blurred vision.",Migraine,Neurologist,Low
+"I have wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have morning sickness, missed period, nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have fever, shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have nausea, chest pain, sweating, dizziness, shortness of breath.",Heart Attack,Cardiologist,High
+"I have dry skin, skin inflammation, blisters.",Eczema,Dermatologist,Low
+"I have nausea, mild abdominal pain, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, blurred vision, throbbing headache, sensitivity to light.",Migraine,Neurologist,Low
+"I have runny nose, mild headache, fever, cough, sore throat.",Common Cold,General Physician,Low
+"I have excessive thirst, fatigue, frequent urination, weight loss.",Diabetes,Endocrinologist,Medium
+"I have throbbing headache, blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have mild abdominal pain, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have headache, dizziness, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have vomiting, stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have diarrhea, cough, vomiting.",Child Fever,Pediatrician,Medium
+"I have chest discomfort, dizziness, blurred vision, headache.",Hypertension,Cardiologist,Medium
+"I have nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have runny nose, cough, mild headache.",Common Cold,General Physician,Low
+"I have cough, diarrhea.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, dizziness, nausea, sweating, chest pain.",Heart Attack,Cardiologist,High
+"I have frequent urination, fatigue, weight loss.",Diabetes,Endocrinologist,Medium
+"I have nausea, bloating, vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have chills, body ache, fatigue, high fever.",Flu,General Physician,Medium
+"I have dizziness, shortness of breath, nausea, sweating, chest pain.",Heart Attack,Cardiologist,High
+"I have cough, high fever.",Child Fever,Pediatrician,Medium
+"I have chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have fever, shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have skin inflammation, dry skin.",Eczema,Dermatologist,Low
+"I have weight loss, fatigue.",Diabetes,Endocrinologist,Medium
+"I have dizziness, chest discomfort, headache.",Hypertension,Cardiologist,Medium
+"I have nausea, chest pain, shortness of breath, sweating.",Heart Attack,Cardiologist,High
+"I have missed period, mild abdominal pain, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have mild abdominal pain, nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, missed period, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have skin inflammation, blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have frequent urination, weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have mild headache, fever.",Common Cold,General Physician,Low
+"I have fatigue, weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have missed period, morning sickness, nausea, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have shortness of breath, sweating, dizziness, chest pain, nausea.",Heart Attack,Cardiologist,High
+"I have sensitivity to light, nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have runny nose, cough, mild headache, fever, sore throat.",Common Cold,General Physician,Low
+"I have mild abdominal pain, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have cough with phlegm, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have mild abdominal pain, nausea, morning sickness, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have chills, cough, fatigue, body ache, high fever.",Flu,General Physician,Medium
+"I have sore throat, runny nose, mild headache, cough.",Common Cold,General Physician,Low
+"I have sensitivity to light, nausea, throbbing headache, blurred vision.",Migraine,Neurologist,Low
+"I have fever, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have fever, chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have high fever, lethargy, diarrhea.",Child Fever,Pediatrician,Medium
+"I have vomiting, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have chest tightness, persistent cough, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have sore throat, cough, runny nose.",Common Cold,General Physician,Low
+"I have dizziness, nausea, chest pain.",Heart Attack,Cardiologist,High
+"I have wheezing, chest tightness.",Asthma,Pulmonologist,Medium
+"I have mild abdominal pain, nausea, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have weight loss, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have nausea, throbbing headache.",Migraine,Neurologist,Low
+"I have chest pain, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have chest discomfort, headache, dizziness, blurred vision.",Hypertension,Cardiologist,Medium
+"I have persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have morning sickness, nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have high fever, lethargy, cough, diarrhea.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have runny nose, cough, sore throat.",Common Cold,General Physician,Low
+"I have chest discomfort, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have sore throat, runny nose, cough.",Common Cold,General Physician,Low
+"I have vomiting, lethargy.",Child Fever,Pediatrician,Medium
+"I have stomach pain, vomiting, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have diarrhea, high fever, cough.",Child Fever,Pediatrician,Medium
+"I have vomiting, diarrhea, lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have fever, mild headache, cough.",Common Cold,General Physician,Low
+"I have vomiting, nausea, stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have fever, mild headache, cough, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have cough with phlegm, chest pain, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have stomach pain, vomiting, nausea.",Gastritis,Gastroenterologist,Medium
+"I have headache, dizziness, blurred vision, chest discomfort.",Hypertension,Cardiologist,Medium
+"I have dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have nausea, throbbing headache, sensitivity to light, blurred vision.",Migraine,Neurologist,Low
+"I have vomiting, stomach pain, bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have nausea, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have sensitivity to light, throbbing headache, blurred vision, nausea.",Migraine,Neurologist,Low
+"I have fatigue, cough, high fever, body ache, chills.",Flu,General Physician,Medium
+"I have shortness of breath, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium
+"I have high fever, diarrhea.",Child Fever,Pediatrician,Medium
+"I have morning sickness, mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have diarrhea, lethargy.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have missed period, mild abdominal pain, morning sickness, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have cough, sore throat, mild headache.",Common Cold,General Physician,Low
+"I have nausea, missed period, morning sickness.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have vomiting, stomach pain.",Gastritis,Gastroenterologist,Medium
+"I have chills, body ache.",Flu,General Physician,Medium
+"I have dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have chest discomfort, headache, blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have skin inflammation, red itchy rash, blisters.",Eczema,Dermatologist,Low
+"I have cough, runny nose, sore throat, fever, mild headache.",Common Cold,General Physician,Low
+"I have fatigue, chills, body ache.",Flu,General Physician,Medium
+"I have persistent cough, wheezing, shortness of breath, chest tightness.",Asthma,Pulmonologist,Medium
+"I have frequent urination, weight loss, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have cough, sore throat, fever.",Common Cold,General Physician,Low
+"I have mild headache, fever, runny nose, cough.",Common Cold,General Physician,Low
+"I have chest tightness, wheezing, persistent cough.",Asthma,Pulmonologist,Medium
+"I have stomach pain, bloating.",Gastritis,Gastroenterologist,Medium
+"I have cough, high fever, vomiting, lethargy.",Child Fever,Pediatrician,Medium
+"I have blisters, skin inflammation, dry skin, red itchy rash.",Eczema,Dermatologist,Low
+"I have cough, body ache.",Flu,General Physician,Medium
+"I have chest pain, cough with phlegm, shortness of breath, fever.",Pneumonia,Pulmonologist,High
+"I have dizziness, chest discomfort, blurred vision.",Hypertension,Cardiologist,Medium
+"I have cough, chills, high fever, body ache.",Flu,General Physician,Medium
+"I have mild abdominal pain, nausea.",Pregnancy Checkup,Gynecologist,Low
+"I have fatigue, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have chest pain, shortness of breath.",Heart Attack,Cardiologist,High
+"I have dry skin, blisters, red itchy rash.",Eczema,Dermatologist,Low
+"I have dizziness, nausea, chest pain, sweating, shortness of breath.",Heart Attack,Cardiologist,High
+"I have fatigue, excessive thirst, weight loss, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have bloating, nausea.",Gastritis,Gastroenterologist,Medium
+"I have vomiting, stomach pain, nausea, bloating.",Gastritis,Gastroenterologist,Medium
+"I have sweating, nausea, chest pain, shortness of breath, dizziness.",Heart Attack,Cardiologist,High
+"I have blurred vision, dizziness.",Hypertension,Cardiologist,Medium
+"I have morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have nausea, blurred vision, sensitivity to light.",Migraine,Neurologist,Low
+"I have morning sickness, mild abdominal pain, nausea, missed period.",Pregnancy Checkup,Gynecologist,Low
+"I have wheezing, shortness of breath, persistent cough, chest tightness.",Asthma,Pulmonologist,Medium
+"I have high fever, body ache.",Flu,General Physician,Medium
+"I have mild headache, cough, sore throat, fever.",Common Cold,General Physician,Low
+"I have weight loss, fatigue, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have weight loss, frequent urination, fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have fatigue, high fever.",Flu,General Physician,Medium
+"I have stomach pain, nausea.",Gastritis,Gastroenterologist,Medium
+"I have skin inflammation, blisters, dry skin.",Eczema,Dermatologist,Low
+"I have throbbing headache, blurred vision, nausea, sensitivity to light.",Migraine,Neurologist,Low
+"I have shortness of breath, cough with phlegm, fever.",Pneumonia,Pulmonologist,High
+"I have fever, runny nose, mild headache.",Common Cold,General Physician,Low
+"I have mild headache, fever, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have wheezing, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have runny nose, cough, fever.",Common Cold,General Physician,Low
+"I have chest pain, fever.",Pneumonia,Pulmonologist,High
+"I have nausea, bloating, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have shortness of breath, chest pain.",Pneumonia,Pulmonologist,High
+"I have lethargy, cough, high fever, vomiting.",Child Fever,Pediatrician,Medium
+"I have dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have sensitivity to light, blurred vision, throbbing headache, nausea.",Migraine,Neurologist,Low
+"I have vomiting, high fever, lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have dry skin, skin inflammation.",Eczema,Dermatologist,Low
+"I have diarrhea, lethargy, cough.",Child Fever,Pediatrician,Medium
+"I have shortness of breath, chest tightness, persistent cough, wheezing.",Asthma,Pulmonologist,Medium
+"I have missed period, nausea, morning sickness, mild abdominal pain.",Pregnancy Checkup,Gynecologist,Low
+"I have dizziness, nausea.",Heart Attack,Cardiologist,High
+"I have excessive thirst, fatigue.",Diabetes,Endocrinologist,Medium
+"I have fatigue, excessive thirst.",Diabetes,Endocrinologist,Medium
+"I have high fever, diarrhea, cough, lethargy.",Child Fever,Pediatrician,Medium
+"I have sore throat, fever, runny nose.",Common Cold,General Physician,Low
+"I have chest discomfort, dizziness.",Hypertension,Cardiologist,Medium
+"I have sore throat, fever, cough.",Common Cold,General Physician,Low
+"I have fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have blurred vision, headache, dizziness.",Hypertension,Cardiologist,Medium
+"I have high fever, cough, diarrhea.",Child Fever,Pediatrician,Medium
+"I have nausea, bloating, stomach pain, vomiting.",Gastritis,Gastroenterologist,Medium
+"I have dizziness, chest pain, nausea.",Heart Attack,Cardiologist,High
+"I have chills, cough.",Flu,General Physician,Medium
+"I have chest tightness, shortness of breath.",Asthma,Pulmonologist,Medium
+"I have weight loss, excessive thirst, frequent urination.",Diabetes,Endocrinologist,Medium
+"I have cough, runny nose, sore throat.",Common Cold,General Physician,Low
+"I have shortness of breath, fever, chest pain.",Pneumonia,Pulmonologist,High
+"I have chest discomfort, dizziness, headache, blurred vision.",Hypertension,Cardiologist,Medium
+"I have chest pain, shortness of breath, fever, cough with phlegm.",Pneumonia,Pulmonologist,High
+"I have cough with phlegm, fever, chest pain, shortness of breath.",Pneumonia,Pulmonologist,High
+"I have shortness of breath, persistent cough.",Asthma,Pulmonologist,Medium
+"I have chest pain, shortness of breath, nausea, sweating, dizziness.",Heart Attack,Cardiologist,High
+"I have wheezing, chest tightness, persistent cough.",Asthma,Pulmonologist,Medium

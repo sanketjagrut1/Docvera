@@ -1,0 +1,187 @@
+/* --- Base Chatbot Window --- */
+.chatbot-window {
+    width: 100%;
+    max-width: 500px; /* Standard chatbot width */
+    height: 600px; /* Fixed height for chat experience */
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    background-color: #f8f9fa; /* Light background */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* --- Header --- */
+.chatbot-header {
+    padding: 15px;
+    background-color: #007bff; /* Primary Blue for header */
+    color: rgb(238, 232, 232);
+    font-size: 1.1em;
+    font-weight: 600;
+    text-align: center;
+    border-bottom: 1px solid #0056b3;
+}
+
+/* --- Message Container --- */
+.message-container {
+    flex-grow: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* --- Message Rows --- */
+.message-row {
+    display: flex;
+}
+
+.message-row.user {
+    justify-content: flex-end;
+}
+
+.message-row.bot {
+    justify-content: flex-start;
+}
+
+/* --- Message Bubbles --- */
+.message-bubble {
+    max-width: 80%;
+    padding: 10px 15px;
+    border-radius: 20px;
+    line-height: 1.4;
+    font-size: 0.95em;
+    word-wrap: break-word;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+}
+
+.message-bubble.user {
+    background-color: #007bff; /* Primary Blue for user */
+    color: rgb(185, 42, 42);
+    border-bottom-right-radius: 2px;
+}
+
+.message-bubble.bot {
+    background-color: #842c2c; /* White for bot */
+    color: #333;
+    border: 1px solid #e4e7ea;
+    border-bottom-left-radius: 2px;
+}
+
+/* --- Input Area --- */
+.input-area {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #e9ecef;
+    background-color: #ffffff;
+}
+
+.input-area input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 20px;
+    margin-right: 10px;
+    font-size: 0.95em;
+    transition: border-color 0.3s;
+}
+
+.input-area input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.input-area button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.input-area button:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+.input-area button:disabled {
+    background-color: #adb5bd;
+    cursor: not-allowed;
+}
+
+/* --- Prediction Card Styling (The 'Awesome' Part) --- */
+
+.message-bubble.card {
+    background-color: #faffff; /* Light blue background for the card */
+    padding: 0;
+    border: none;
+    max-width: 90%;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.prediction-card {
+    padding: 15px;
+}
+
+.prediction-card.loading {
+    text-align: center;
+    font-style: italic;
+    color: #6c757d;
+}
+
+.card-title {
+    margin-top: 0;
+    font-size: 1.1em;
+    color: #007bff;
+    border-bottom: 1px solid #d7dce2;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+}
+
+.card-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0;
+    font-size: 0.9em;
+}
+
+.item-label {
+    font-weight: 500;
+    color: #495057;
+}
+
+.item-value {
+    font-weight: 700;
+    text-align: right;
+}
+
+.item-value.urgency {
+    padding: 2px 8px;
+    border-radius: 15px;
+    color: white;
+    font-size: 0.8em;
+}
+
+.item-value.doctor {
+    color: #388e3c; /* Green color for doctor recommendation */
+}
+
+.book-appointment-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #28a745; /* Success Green for CTA */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.book-appointment-btn:hover {
+    background-color: #1e7e34;
+}
